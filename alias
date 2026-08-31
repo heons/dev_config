@@ -32,6 +32,8 @@ alias go-batch='cd ~/aurora-workspace/services/batch-geocoder'
 alias go-deployment='cd ~/aurora-workspace/others/aurora-deployment'
 alias go-tester='cd ~/aurora-workspace/services/aurora-fuzzy-tester/fuzzy-tester'
 
+alias clean-branch='bash ~/aurora-workspace/scripts/git_clean_branches.sh'
+
 alias es-create-index='node ~~/aurora-workspace/packages/aurora-schema/scripts/create_index.js'
 alias es-run='docker-compose -f /home/huenoh/aurora-workspace/others/aurora-docker/projects/north-america/docker-compose.yml up -d elasticsearch-local'
 alias es-stop='docker stop elasticsearch-local'
@@ -40,5 +42,3 @@ alias aws-logins='aws sso login --profile stage-admin && aws sso login --profile
 alias use-aws-dev='export AWS_PROFILE=dev-admin'
 alias use-aws-stage='export AWS_PROFILE=stage-admin'
 alias use-aws-prod='export AWS_PROFILE=prod-admin'
-
-alias clean-branch='bash /Users/huenoh/aurora-workspace/scripts/git_clean_branches.sh'
