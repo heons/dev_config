@@ -41,4 +41,4 @@ alias use-aws-dev='export AWS_PROFILE=dev-admin'
 alias use-aws-stage='export AWS_PROFILE=stage-admin'
 alias use-aws-prod='export AWS_PROFILE=prod-admin'
 
-alias clean-branch='/Users/huenoh/aurora-workspace/scripts/git_clean_branches.sh'
+alias clean-branch='bash /Users/huenoh/aurora-workspace/scripts/git_clean_branches.sh'
