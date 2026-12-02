@@ -22,6 +22,11 @@ alias npm-ie='npm install --tag experimental'
 alias npm-iw='npm install --workspaces=false'
 alias npm-rm='rm -rf node_modules/'
 
+# Codex
+alias codex-resume='codex resume --approve-for-me'
+alias codex-update='codex update && codex app-server daemon restart'
+alias codex-mcp-login='codex mcp login atlassian && codex mcp login datadog'
+
 # Refresh aliases locally based on this file
 alias refresh-alias='curl -sS https://raw.githubusercontent.com/heons/dev_config/master/alias >> ~/.aliases && source ~/.aliases'
 
@@ -31,8 +36,6 @@ alias go-api='cd ~/aurora-workspace/services/aurora-api'
 alias go-batch='cd ~/aurora-workspace/services/batch-geocoder'
 alias go-deployment='cd ~/aurora-workspace/others/aurora-deployment'
 alias go-tester='cd ~/aurora-workspace/services/aurora-fuzzy-tester/fuzzy-tester'
-
-
 
 alias es-create-index='node ~~/aurora-workspace/packages/aurora-schema/scripts/create_index.js'
 alias es-run='docker-compose -f /home/huenoh/aurora-workspace/others/aurora-docker/projects/north-america/docker-compose.yml up -d elasticsearch-local'
